@@ -1,10 +1,10 @@
 [
   {
-    "listing": "/archive/catalog.html",
+    "listing": "/archive/index.html",
     "items": [
+      "/archive/2026/brianna-meikle/index.html",
       "/archive/2026/michal-nissimoff/index.html",
       "/archive/2026/morgan-pay/index.html",
-      "/archive/2026/brianna-meikle/index.html",
       "/archive/2025/jayson-banton/index.html",
       "/archive/2025/joseph-nicoletti/index.html",
       "/archive/2025/kanisha-kellum/index.html",
@@ -37,13 +37,6 @@
       "/archive/2022/kristina-newman/index.html",
       "/archive/2022/meredith-eib/index.html",
       "/archive/2022/william-pazdziora/index.html"
-    ]
-  },
-  {
-    "listing": "/archive/index.html",
-    "items": [
-      "/archive/2026/morgan-pay/index.html",
-      "/archive/2026/brianna-meikle/index.html"
     ]
   }
 ]

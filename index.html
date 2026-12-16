@@ -38,7 +38,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-2f5df379a58b258e96c21c0638c20c03.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e8ed035aad77ed4e1cf93240701afdcf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-4bf97a23ccbb560f5bc941bbd3d19b2f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -114,12 +114,8 @@ background: #0b1d33;
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./archive/catalog.html"> 
-<span class="menu-text">Research Catalog</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./archive/index.html"> 
-<span class="menu-text">Featured</span></a>
+<span class="menu-text">Research Catalog</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -140,11 +136,9 @@ background: #0b1d33;
 <style>
 /* Embedded mode. The Berklee program site frames this very page, so the archive's
    front page and the Berklee page are one file and can never drift apart. What is
-   hidden is only the site chrome and the featured projects, which name three
-   students and do not belong on an institutional page while permissions are open. */
+   hidden is only the site chrome. */
 html.embedded #quarto-header,
-html.embedded footer.footer,
-html.embedded .home-band { display: none !important; }
+html.embedded footer.footer { display: none !important; }
 html.embedded #quarto-content.page-navbar { padding-top: 0 !important; }
 html.embedded .cover { padding-top: 1rem; }
 /* The search results are the biggest source of height variance between a phone
@@ -233,11 +227,9 @@ html.embedded body { background: #fff; }
     <div class="cover-text">
       <h1>Vocal Pedagogy <em>Research</em> Archive</h1>
       <p class="lede">Graduate research in vocal pedagogy from Boston Conservatory at Berklee,
-        2022–2026. Search every study, follow a topic across cohorts, and open selected studies
-        in full.</p>
+        2022–2026. Search every study and follow a topic across cohorts.</p>
       <div class="cta">
-        <a class="solid" href="archive/catalog.html">Search the catalog</a>
-        <a class="line" href="archive/index.html">Featured projects</a>
+        <a class="solid" href="archive/index.html">Search the catalog</a>
       </div>
       <div class="facts">
         <div><b>35</b>studies</div>
@@ -392,32 +384,12 @@ show(null);
 </div>
   </div>
 </section>
-<section class="home-band">
-  <h2>Featured projects</h2>
-  <div class="feat">
-    <a href="archive/2026/brianna-meikle/">
-      <span class="n">Brianna Meikle · 2026</span>
-      <h3>Examining Performance Anxiety and Co-Regulation in the Vocal Audition</h3>
-      <p>Heart rate monitoring during mock auditions reveals the physiological gap between singer and panelist.</p>
-    </a>
-    <a href="archive/2026/michal-nissimoff/">
-      <span class="n">Michal Nissimoff · 2026</span>
-      <h3>Vocal Expression Through Group Free Improvisation</h3>
-      <p>Mixed-methods study of how somatic-improvisational practice influences singers' artistic risk-taking.</p>
-    </a>
-    <a href="archive/2026/morgan-pay/">
-      <span class="n">Morgan Pay Staley · 2026</span>
-      <h3>Animal and Phoneme Mimic Exercises and Singing Voice Quality</h3>
-      <p>Acoustic analysis of how targeted vocal exercises shape the singing voice.</p>
-    </a>
-  </div>
-</section>
 <section class="find">
   <div>
     <h2>Find a study</h2>
     <input id="q" type="search" placeholder="Search by word, author, year or topic" aria-label="Search studies">
     <p id="count"></p>
-    <p class="find-all"><a href="archive/catalog.html">Open the full Research Catalog</a></p>
+    <p class="find-all"><a href="archive/index.html">Open the full Research Catalog</a></p>
   </div>
   <div id="results"></div>
 </section>
