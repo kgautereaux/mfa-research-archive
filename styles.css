@@ -100,8 +100,6 @@ th { font-weight: 600; text-transform: uppercase; font-size: 0.78rem; letter-spa
 /* Title block metadata: 4 columns for Author / Advisors / Published / Modified */
 #title-block-header .quarto-title-meta { grid-template-columns: repeat(4, 1fr) !important; }
 
-/* Plotly figure containers */
-.plotly-graph-div { margin: 1.5rem 0; }
 
 /* Footer */
 .nav-footer {
@@ -123,7 +121,7 @@ th { font-weight: 600; text-transform: uppercase; font-size: 0.78rem; letter-spa
   background: radial-gradient(120% 90% at 70% 40%, var(--night2), var(--night));
   color: #eaf1fb;
 }
-.cover-grid, .home-band, .find, .home-about {
+.cover-grid, .find, .home-about {
   max-width: 74rem;
   margin: 0 auto;
   padding-inline: 24px;
@@ -171,23 +169,7 @@ th { font-weight: 600; text-transform: uppercase; font-size: 0.78rem; letter-spa
 .cover .tm-panel li a { color: #ffffff; }
 .cover .tm-panel li span { color: #8ea6c8; }
 
-.home-band { padding-block: 72px 24px; }
-.home-band h2, .find h2 { font: 400 2.3rem/1.2 var(--serif); margin: 0 0 1.75rem; }
-.feat { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
-.feat a {
-  display: block;
-  text-decoration: none;
-  color: var(--ink);
-  background: var(--card);
-  border: 1px solid var(--rule);
-  border-radius: 14px;
-  padding: 26px;
-  transition: transform 0.15s, box-shadow 0.15s;
-}
-.feat a:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(11, 29, 51, 0.08); }
-.feat .n { font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue); font-weight: 600; }
-.feat h3 { font: 400 1.45rem/1.3 var(--serif); margin: 0.6rem 0 0.7rem; }
-.feat p { color: var(--dim); margin: 0; font-size: 0.92rem; }
+.find h2 { font: 400 2.3rem/1.2 var(--serif); margin: 0 0 1.75rem; }
 
 .find {
   display: grid;
@@ -245,16 +227,15 @@ th { font-weight: 600; text-transform: uppercase; font-size: 0.78rem; letter-spa
 .built-with a { color: var(--ink); }
 
 @media (max-width: 860px) {
-  .cover-grid, .cover .tm-wrap, .feat, .find, .home-about { grid-template-columns: 1fr; }
+  .cover-grid, .cover .tm-wrap, .find, .home-about { grid-template-columns: 1fr; }
   .find { gap: 1.5rem; }
 }
 
 /* Quarto's custom-layout styles pad sections and rule h2s; these win over them */
-#quarto-content > .home-band { padding-block: 72px 24px; }
 #quarto-content > .find { padding-block: 72px; }
 #quarto-content > .home-about { padding-block: 40px 56px; }
 #quarto-content > .cover { padding-top: 0; }
-.page-layout-custom .home-band h2, .page-layout-custom .find h2 { border-bottom: 0; padding-bottom: 0; }
+.page-layout-custom .find h2 { border-bottom: 0; padding-bottom: 0; }
 
 /* Active items in the page contents and archive sidebar: blue, not Quarto's green */
 #TOC .nav-link.active, #TOC a.active { color: var(--blue) !important; border-left-color: var(--blue) !important; }
