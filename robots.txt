@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://research.kaylagautereaux.com/sitemap.xml
